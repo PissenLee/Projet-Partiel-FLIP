@@ -1,0 +1,227 @@
+/* --- Variables et Reset --- */
+:root {
+    --color-blue-main: #5697BF;    /* Couleur du header et titres */
+    --color-blue-dark: #5697BF;    /* Titres sections */
+    --color-pink-text: #FF6B81;    /* Couleur du texte principal */
+    --color-btn-bg: #5697BF;       /* Bouton header */
+    --color-bg: #fdfdfd;           /* Fond de page très clair */
+    --font-main: 'Montserrat', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--color-bg);
+    color: var(--color-pink-text);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* --- Header / Navigation --- */
+.navbar-container {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar {
+    background-color: var(--color-blue-main);
+    width: 100%;
+    max-width: 1100px;
+    height: 80px;
+    border-radius: 50px; /* Forme de pilule */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.nav-left a, .nav-right a {
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin: 0 15px;
+    text-transform: uppercase;
+}
+
+/* Logo central */
+.nav-center {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header-logo {
+    height: 250px; /* Ajuste ce chiffre pour grossir/rétrécir */
+    width: auto;  /* Garde les proportions */
+    display: block;
+}
+.logo-text {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 1.8rem;
+    color: #e0e0e0; /* Texte gris clair/blanc 'FLIP' */
+    text-shadow: 2px 2px 0px #557a99; /* Effet 3D léger */
+}
+
+/* Bouton Se Connecter */
+.btn-login {
+    background-color: var(--color-btn-bg);
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+.btn-login:hover {
+    background-color: #89a8cf;
+}
+
+/* --- Contenu Principal --- */
+.content-wrapper {
+    max-width: 800px;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.main-title {
+    color: var(--color-blue-main);
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin: 40px 0 60px 0;
+}
+
+/* Sections de texte */
+.text-block {
+    margin-bottom: 60px;
+}
+
+.images {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 40px;
+    height: 300px;
+    width: auto;
+}
+
+.text-block h2 {
+    color: var(--color-blue-dark);
+    font-size: 1.4rem;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.text-block p {
+    margin-bottom: 20px;
+    font-weight: 500;
+    font-size: 1.05rem;
+}
+
+/* Liste à puces personnalisée */
+.feature-list {
+    list-style: none;
+    padding: 0;
+}
+
+.feature-list li {
+    margin-bottom: 20px;
+    position: relative;
+    padding-left: 20px; /* Espace pour la puce */
+}
+
+/* Petite puce rose devant les items de liste */
+.feature-list li::before {
+    content: "•";
+    color: var(--color-pink-text);
+    font-weight: bold;
+    font-size: 1.5rem;
+    position: absolute;
+    left: 0;
+    top: -5px;
+}
+
+/* --- Footer --- */
+footer {
+    width: 100%;
+    max-width: 1100px;
+    margin-top: 50px;
+    padding: 40px 20px;
+    border-top: 1px solid #eee; /* Ligne fine si nécessaire */
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+
+/* Logo du bas (Footer) */
+.footer-logo {
+    height: 250px; /* Souvent un peu plus petit en bas */
+    width: auto;
+    display: block;
+}
+
+
+.logo-icon-footer {
+    color: var(--color-btn-bg);
+    font-size: 1.5rem;
+}
+
+.logo-text-footer {
+    font-weight: 900;
+    font-size: 1.5rem;
+    color: var(--color-btn-bg);
+}
+
+.footer-links a {
+    color: var(--color-blue-dark);
+    text-decoration: none;
+    font-size: 0.8rem;
+    margin: 0 10px;
+}
+
+.footer-socials a {
+    color: var(--color-blue-dark);
+    margin: 0 8px;
+    font-size: 1rem;
+}
+
+/* Bas du footer (Copyright) */
+.footer-bottom hr {
+    border: 0;
+    border-top: 1px solid #dae5f0;
+    margin-bottom: 20px;
+}
+
+.legal {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 0.7rem;
+    color: #8faec9;
+}
+
+.legal a {
+    color: #8faec9;
+    text-decoration: underline;
+}
+
+
+    
+
+
+
+

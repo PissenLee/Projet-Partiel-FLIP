@@ -1,0 +1,257 @@
+/* --- Variables --- */
+:root {
+    --color-bg-yellow: #ffec00;     /* Le jaune Minions */
+    --color-text-blue: #588bb3;     /* Le bleu FLIP */
+    --color-nav-text: #eac100;      /* Jaune foncé pour le menu */
+    --color-white: #ffffff;
+    --font-main: 'Montserrat', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--color-bg-yellow); /* Fond général jaune */
+    color: var(--color-white);
+    overflow-x: hidden; /* Évite scroll horizontal si images dépassent */
+}
+
+/* --- Navigation (Style Pilule Blanche) --- */
+.navbar-container {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    z-index: 100; /* Le menu passe au-dessus des images */
+}
+
+.navbar {
+    background-color: var(--color-white);
+    width: 100%;
+    max-width: 1200px;
+    height: 80px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.nav-left a, .nav-right a {
+    color: #ffd200; /* Jaune or pour le texte du menu */
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 0.9rem;
+    margin: 0 15px;
+    text-transform: uppercase;
+}
+
+/* Logo Central */
+.nav-center {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.header-logo {
+    height: 250px; /* Ajuste ce chiffre pour grossir/rétrécir */
+    width: auto;  /* Garde les proportions */
+    display: block;
+}
+.logo-icon { font-size: 1.8rem; transform: rotate(45deg); }
+.logo-text { font-weight: 900; font-size: 2rem; }
+
+/* Bouton Se Connecter */
+.btn-login {
+    background-color: var(--color-text-blue);
+    color: white !important; /* Force le blanc */
+    padding: 12px 25px;
+    border-radius: 25px;
+}
+
+/* --- Section Hero (Titres + Minions) --- */
+.hero-section {
+    position: relative; /* Important pour placer les minions */
+    text-align: center;
+    padding-top: 40px;
+    min-height: 600px; /* Hauteur min pour laisser place aux images */
+}
+
+.main-title {
+    font-size: 4.5rem; /* Très gros titre */
+    font-weight: 900;
+    font-style: italic;
+    margin-bottom: 0;
+    text-shadow: 2px 2px 0px rgba(0,0,0,0.05);
+}
+
+.subtitle {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-top: -10px;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+/* Conteneur Produit Central */
+.product-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    position: relative;
+    z-index: 10;
+}
+
+.product-image {
+    max-width: 400px; /* Ajuste selon la taille de ton image produit */
+    height: auto;
+    filter: drop-shadow(0 10px 20px rgba(0,0,0,0.1));
+}
+
+/* --- Positionnement des Minions (Décoration) --- */
+.deco-minion {
+    position: absolute;
+    z-index: 5;
+}
+
+/* 1. Minion Haut Gauche (Coucou) */
+.minion-top-left {
+    top: 50px;
+    left: 0;
+    width: 250px; /* Ajuste la taille */
+    transform: rotate(-10deg);
+}
+
+/* 2. Minion Haut Droite (Tête en bas) */
+.minion-top-right {
+    top: -20px;
+    right: 50px;
+    width: 180px;
+}
+
+/* 3. Minions Droite (Grappe qui pend) */
+.minion-hanging-right {
+    top: 200px;
+    right: 0;
+    width: 200px;
+}
+
+/* --- Section Info Blanche (Bas de page) --- */
+.info-container {
+    padding: 0 20px 80px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.white-box {
+    background-color: var(--color-white);
+    width: 100%;
+    max-width: 1000px;
+    border-radius: 40px;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Centre le contenu */
+    position: relative;
+    min-height: 250px;
+}
+
+.box-text {
+    text-align: center;
+    color: var(--color-text-blue);
+    font-weight: 900;
+    font-size: 1.8rem;
+    line-height: 1.4;
+    text-transform: uppercase;
+}
+
+.box-text .date {
+    font-size: 2.2rem;
+    margin-top: 10px;
+}
+
+/* Minion Mégaphone (Sort de la boite) */
+.minion-mega {
+    position: absolute;
+    left: -50px; /* Fait dépasser l'image à gauche */
+    bottom: -20px;
+    width: 200px;
+}
+
+/* --- Footer (Adapté en bleu sur jaune) --- */
+footer {
+    padding: 20px 40px;
+    color: var(--color-text-blue);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto 30px auto;
+}
+
+.footer-logo {
+    height: 250px; /* Souvent un peu plus petit en bas */
+    width: auto;
+    display: block;
+}
+.logo-icon-footer { font-size: 1.5rem; transform: rotate(45deg); margin-right: 5px; }
+.logo-text-footer { font-weight: 900; font-size: 1.5rem; }
+
+.footer-links a, .footer-socials a {
+    color: var(--color-text-blue);
+    text-decoration: none;
+    font-weight: 700;
+    margin: 0 10px;
+    font-size: 0.9rem;
+}
+
+.footer-bottom hr {
+    border: 0;
+    border-top: 1px solid rgba(88, 139, 179, 0.3);
+    margin-bottom: 20px;
+}
+
+.legal {
+    text-align: center;
+    font-size: 0.7rem;
+    color: var(--color-text-blue);
+    opacity: 0.8;
+}
+.legal a { color: inherit; text-decoration: none; margin: 0 5px; }
+
+/* --- Mobile Responsive --- */
+@media (max-width: 900px) {
+    .main-title { font-size: 2.5rem; }
+    .subtitle { font-size: 1.5rem; }
+    
+    /* On cache ou réduit les minions sur mobile pour pas casser le site */
+    .minion-top-left, .minion-top-right, .minion-hanging-right {
+        display: none; /* Ou reduire width à 80px */
+    }
+    
+    .white-box {
+        flex-direction: column;
+        padding-top: 80px; /* Place pour le minion */
+    }
+    
+    .minion-mega {
+        left: 50%;
+        transform: translateX(-50%);
+        top: -60px;
+        bottom: auto;
+        width: 120px;
+    }
+    
+    .box-text { font-size: 1.2rem; }
+    
+    .navbar { flex-direction: column; height: auto; padding: 20px; gap: 15px;}
+    .nav-left, .nav-right { display: flex; flex-direction: column; gap: 10px; text-align: center;}
+    .footer-content { flex-direction: column; gap: 20px; text-align: center;}
+}

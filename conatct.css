@@ -1,0 +1,292 @@
+/* --- Variables & Couleurs exactes des captures --- */
+:root {
+    /* Le bleu principal (Header, Titres, Bouton Envoyer) */
+    --color-blue-main: #689bc4;    
+    
+    /* Le bleu des labels (Prénom, Email...) - un peu plus gris/doux */
+    --color-text-label: #7ca5c2;   
+    
+    /* Le fond des champs de texte (très pâle) */
+    --color-input-bg: #f5faff;     
+    
+    /* La bordure des champs de texte */
+    --color-input-border: #9ec5e4; 
+    
+    /* Le gros "OU" très clair */
+    --color-blue-light: #cddff2;   
+    
+    /* Fond de page général */
+    --color-bg: #fdfdfd;           
+    
+    /* Police */
+    --font-main: 'Montserrat', sans-serif;
+}
+
+/* Reset de base */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--color-bg);
+    color: var(--color-blue-main);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* --- Header / Navigation (Pilule Bleue) --- */
+.navbar-container {
+    width: 100%;
+    padding: 25px;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar {
+    background-color: var(--color-blue-main);
+    width: 100%;
+    max-width: 1100px;
+    height: 80px;
+    border-radius: 50px; /* Forme arrondie pilule */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    color: white;
+    /* Ombre légère sous le menu */
+    box-shadow: 0 4px 12px rgba(104, 155, 196, 0.3);
+}
+
+.nav-left a, .nav-right a {
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin: 0 15px;
+    text-transform: uppercase;
+}
+
+/* Logo central header */
+.nav-center {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.header-logo {
+    height: 250px; /* Souvent un peu plus petit en bas */
+    width: auto;
+    display: block;
+}
+
+/* Bouton Se Connecter */
+.btn-login {
+    background-color: #9abce4; /* Bleu un peu plus clair */
+    padding: 10px 25px;
+    border-radius: 25px;
+    transition: background 0.3s;
+}
+
+/* --- Page Contact --- */
+
+/* Titres du haut */
+.contact-header {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 50px;
+    padding: 0 20px;
+}
+
+.main-title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+    color: var(--color-blue-main);
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: var(--color-blue-main);
+    font-weight: 500;
+}
+
+/* Conteneur du formulaire */
+.contact-form-container {
+    width: 100%;
+    max-width: 700px; /* Largeur pour contrôler les champs */
+    padding: 0 20px;
+    margin-bottom: 50px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px; /* Espacement vertical entre les champs */
+}
+
+/* Styles des Labels (Prénom, Email...) */
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--color-text-label); /* Le bleu gris de ta capture */
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-align: left;
+}
+
+/* Styles des Input et Textarea (Les carrés) */
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid var(--color-input-border); /* Bordure bleue */
+    background-color: var(--color-input-bg);     /* Fond bleu très pâle */
+    font-size: 1rem;
+    color: #557a96;
+    font-family: var(--font-main);
+    border-radius: 4px; /* Coins très légèrement arrondis (comme l'image) */
+}
+
+/* Focus : Quand on clique dans le champ */
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--color-blue-main);
+    background-color: #fff;
+}
+
+.form-group textarea {
+    min-height: 200px; /* Grande zone de texte comme sur l'image */
+    resize: vertical;
+}
+
+.form-group textarea::placeholder {
+    color: var(--color-text-label);
+    opacity: 0.7;
+}
+
+/* Checkbox (Accepter les conditions) */
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    border: 2px solid var(--color-input-border);
+    cursor: pointer;
+}
+
+.checkbox-label {
+    font-size: 0.85rem;
+    color: var(--color-text-label);
+    font-weight: 500;
+    margin-bottom: 0 !important; /* Annule la marge du label standard */
+}
+
+/* Bouton Envoyer */
+.btn-submit {
+    background-color: var(--color-blue-main);
+    color: white;
+    font-family: var(--font-main);
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 15px 40px;
+    border: none;
+    cursor: pointer;
+    align-self: center; /* Centre le bouton horizontalement */
+    margin-top: 10px;
+    transition: opacity 0.3s;
+    border-radius: 2px; /* Bouton rectangulaire légèrement adouci */
+}
+
+.btn-submit:hover {
+    opacity: 0.9;
+}
+
+/* Section "OU" et Téléphone */
+.contact-alternative {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.or-divider {
+    font-size: 4rem;
+    font-weight: 900;
+    color: var(--color-blue-light); /* Le bleu très clair */
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.phone-number {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--color-blue-main);
+    max-width: 500px;
+    margin: 0 auto;
+    line-height: 1.3;
+}
+
+/* --- Footer simple (Bleu sur fond clair) --- */
+footer {
+    width: 100%;
+    margin-top: auto; /* Pousse le footer tout en bas */
+    padding: 20px;
+    border-top: 1px solid #e1eaf4;
+}
+/* Logo du bas (Footer) */
+.footer-logo {
+    height: 250px; /* Souvent un peu plus petit en bas */
+    width: auto;
+    display: block;
+}
+.footer-content {
+    display: flex;
+    justify-content: center; /* Centré comme sur ta capture */
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+/* Liens du footer (Accueil, Bouton 3...) */
+.footer-links {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-links a {
+    color: #8da9c4; /* Bleu gris clair pour les petits liens */
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.8rem;
+}
+.footer-links a.active {
+    color: var(--color-blue-main); /* Lien actif en bleu plus fort */
+}
+
+/* Icônes sociaux */
+.footer-socials {
+    margin-left: auto; /* Pousse les icônes à droite si l'écran est large */
+    display: flex;
+    gap: 15px;
+}
+.footer-socials a { color: #8da9c4; font-size: 1.1rem; }
+
+.footer-bottom {
+    text-align: center;
+    font-size: 0.65rem;
+    color: #aabdd1;
+    margin-top: 20px;
+}
+.footer-bottom a { color: #aabdd1; text-decoration: none; margin: 0 5px; }
+
+

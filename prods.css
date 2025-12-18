@@ -1,0 +1,288 @@
+/* --- VARIABLES DE COULEURS (Basées sur tes images) --- */
+:root {
+    --bg-color: #F0FAFF;          /* Fond bleu très pâle de la page */
+    --blue-header: #6CA6D8;       /* Bleu de la barre de menu */
+    --blue-title: #6CA6D8;        /* Bleu des titres */
+    --blue-text-light: #8CBFE3;   /* Texte descriptif clair */
+    --green-border: #98FB98;      /* Vert menthe fluo/pastel de la bordure carte */
+    --pink-price: #FF6B81;        /* Rose du prix */
+    --btn-blue: #A3C9F0;          /* Bleu bouton panier */
+    --yellow-minion: #FCEFA3;     /* Jaune fond minions */
+    --yellow-text: #F4D03F;       /* Jaune texte "Bientôt" */
+    
+    --font-titles: 'Quicksand', sans-serif; /* Police arrondie pour titres */
+    --font-body: 'Montserrat', sans-serif;  /* Police texte courant */
+}
+
+/* RESET */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background-color: var(--bg-color);
+    font-family: var(--font-body);
+    color: var(--blue-title);
+    overflow-x: hidden; /* Évite scroll horizontal à cause de la bannière penchée */
+}
+
+a { text-decoration: none; color: inherit; font-weight: 700; }
+ul { list-style: none; }
+
+/* --- HEADER / NAVIGATION --- */
+header {
+    padding: 20px 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar {
+    background-color: var(--blue-header);
+    width: 100%;
+    max-width: 1200px;
+    height: 70px;
+    border-radius: 35px; /* Forme pilule */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    color: white;
+    box-shadow: 0 4px 10px rgba(108, 166, 216, 0.3);
+}
+
+.nav-left a, .nav-right a {
+    color: white;
+    margin: 0 15px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Logo central header */
+.header-logo {
+    height: 250px; /* Ajuste ce chiffre pour grossir/rétrécir */
+    width: auto;  /* Garde les proportions */
+    display: block;
+}
+
+.btn-login {
+    background-color: rgba(255, 255, 255, 0.25);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+.btn-login:hover { background-color: rgba(255, 255, 255, 0.4); }
+
+/* --- MAIN CONTENT --- */
+main {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.page-title {
+    font-family: var(--font-titles);
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 50px;
+    color: var(--blue-title);
+}
+
+.brand-name { font-weight: 900; }
+
+/* GRILLE PRODUITS */
+.products-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+/* CARTE PRODUIT (LE STYLE SPÉCIFIQUE) */
+.product-card {
+    background: white;
+    width: 320px;
+    border-radius: 35px;
+    /* C'est ici la bordure verte spécifique */
+    border: 3px solid var(--green-border);
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.03);
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover { transform: translateY(-5px); }
+
+.image-box {
+    width: 100%;
+    height: 200px;
+    background-color: #F9F9F9; /* Gris clair en attendant l'image */
+    border-radius: 20px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Style pour s'assurer que tes images remplissent bien la boite */
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* Ou 'cover' si tu veux que ça remplisse tout */
+}
+
+.product-title {
+    font-family: var(--font-titles);
+    color: var(--blue-title);
+    font-size: 1.1rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.product-subtitle {
+    color: var(--blue-title);
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.product-desc {
+    color: var(--blue-text-light);
+    font-size: 0.85rem;
+    line-height: 1.4;
+    height: 40px; /* Hauteur fixe pour aligner les prix */
+    margin-bottom: 20px;
+    font-weight: 500;
+    padding: 0 10px;
+}
+
+.price {
+    font-family: var(--font-titles);
+    color: var(--pink-price);
+    font-size: 1.8rem;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.btn-add {
+    background-color: var(--btn-blue);
+    color: white;
+    border: none;
+    padding: 12px 0;
+    width: 100%;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    font-weight: 800;
+    font-family: var(--font-titles);
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.btn-add:hover { opacity: 0.9; }
+
+/* --- SECTION MINIONS --- */
+.minions-section {
+    margin-top: 80px;
+    padding-bottom: 50px;
+    text-align: center;
+    overflow: hidden; /* Coupe ce qui dépasse */
+}
+
+.coming-soon {
+    color: var(--yellow-text);
+    font-family: var(--font-titles);
+    font-size: 2rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+    font-style: italic;
+}
+
+.banner-skewed {
+    background-color: var(--yellow-minion);
+    /* L'inclinaison de la bande jaune */
+    transform: rotate(-3deg) scale(1.05); 
+    width: 110%; /* Plus large pour éviter les bords blancs */
+    margin-left: -5%;
+    padding: 50px 0;
+    box-shadow: 0 5px 0 rgba(0,0,0,0.05);
+}
+
+.banner-content {
+    /* On redresse le contenu pour qu'il soit droit (ou on laisse penché selon ton goût) */
+    /* Ici je le laisse penché comme sur l'image 2 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.banner-title {
+    font-family: 'Impact', sans-serif;
+    color: white;
+    font-size: 3.5rem;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 0 rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.btn-discover {
+    background-color: #5D9CEC;
+    color: white;
+    border: none;
+    padding: 12px 40px;
+    border-radius: 30px;
+    font-weight: 800;
+    font-size: 1.2rem;
+    cursor: pointer;
+    box-shadow: 0 4px 0 #4A89C8; /* Effet 3D bouton */
+}
+
+/* Gestion des images minions */
+.minion-img {
+    height: 150px; /* Taille approximative */
+    width: auto;
+    object-fit: contain;
+    filter: drop-shadow(5px 5px 5px rgba(0,0,0,0.2));
+}
+
+/* --- FOOTER --- */
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--blue-text-light);
+    font-size: 0.9rem;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto 30px auto;
+    border-bottom: 1px solid #daeaf5;
+    padding-bottom: 20px;
+}
+
+/* Logo du bas (Footer) */
+.footer-logo {
+    height: 250px; /* Souvent un peu plus petit en bas */
+    width: auto;
+    display: block;
+}
+.footer-links a { margin: 0 15px; color: var(--blue-header); font-weight: 600; }
+.footer-social span { margin-left: 15px; font-weight: bold; cursor: pointer; }
+.copyright { font-size: 0.7rem; opacity: 0.7; }
+

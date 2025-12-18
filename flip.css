@@ -1,0 +1,227 @@
+/* --- VARIABLES --- */
+:root {
+    --bg-color: #F0FAFF;
+    --blue-header: #689bc4;
+    --blue-title: #689bc4; 
+    --pink-flip: #FF6B81;   /* Rose vif du titre FLIP ROUND */
+    --pink-btn: #FF6B81;    /* Rose bouton bas de page */
+    --yellow-glow: rgba(252, 239, 163, 0.8); /* Jaune lumineux transparent */
+    --font-titles: 'Quicksand', sans-serif;
+    --font-body: 'Montserrat', sans-serif;
+}
+
+/* RESET ET BASE */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background-color: var(--bg-color);
+    font-family: var(--font-body);
+    color: var(--blue-title);
+    overflow-x: hidden;
+}
+
+a { text-decoration: none; color: inherit; font-weight: 700; }
+
+/* --- HEADER (Copié de l'autre page) --- */
+header { padding: 20px 40px; display: flex; justify-content: center; }
+
+.navbar {
+    background-color: var(--blue-header);
+    width: 100%; max-width: 1200px; height: 70px;
+    border-radius: 35px;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 0 30px; color: white;
+    box-shadow: 0 4px 10px rgba(108, 166, 216, 0.3);
+}
+
+.nav-left a, .nav-right a {
+    color: white; margin: 0 15px; font-size: 0.85rem;
+    text-transform: uppercase; letter-spacing: 0.5px;
+}
+
+
+.header-logo {
+    height: 250px; /* Ajuste ce chiffre pour grossir/rétrécir */
+    width: auto;  /* Garde les proportions */
+    display: block;
+}
+
+.btn-login {
+    background-color: rgba(255, 255, 255, 0.25);
+    border: none; padding: 10px 20px; border-radius: 20px;
+    color: white; font-weight: bold; cursor: pointer;
+    text-transform: uppercase; font-size: 0.8rem;
+}
+.btn-login:hover { background-color: rgba(255, 255, 255, 0.4); }
+
+
+/* --- SECTION HERO (Titre + Enfants) --- */
+.hero-section {
+    text-align: center;
+    padding: 40px 20px 20px 20px;
+}
+
+.hero-title {
+    font-family: var(--font-titles);
+    font-weight: 900;
+    font-size: 3.5rem;
+    color: var(--pink-flip);
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+.hero-image-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+/* Placeholder pour l'image des enfants (cercle flou comme sur la photo) */
+.img-placeholder-circle {
+    width: 600px;
+    height: 350px;
+    background-color: #ffffff;
+    border-radius: 50% / 20%; /* Forme ovale un peu nuageuse */
+    box-shadow: 0 0 40px 20px rgba(255, 255, 255, 0.8) inset; /* Effet flou interne */
+    display: flex;
+    align-items: center; justify-content: center;
+}
+
+/* Si tu mets une vraie image <img> : */
+.hero-image-container img {
+    max-width: 80%;
+    height: auto;
+    /* Masque progressif si l'image est rectangulaire */
+    mask-image: radial-gradient(ellipse at center, black 50%, transparent 70%);
+}
+
+
+.hero-subtitle {
+    font-family: 'Impact', sans-serif; /* Ou une police condense */
+    font-size: 2rem;
+    color: var(--pink-flip);
+    text-transform: lowercase;
+    opacity: 0.7;
+    margin-bottom: 60px;
+    /* L'effet de flou/vibration du texte */
+    text-shadow: 0px 4px 2px rgba(255, 133, 161, 0.3);
+    letter-spacing: 1px;
+}
+
+
+/* --- SECTION MINION HOME (Fond jaune lumineux) --- */
+.home-minion-section {
+    position: relative;
+    padding: 80px 20px;
+    display: flex;
+    justify-content: center;
+    /* Le grand spot jaune au milieu */
+    background: radial-gradient(circle, var(--yellow-glow) 0%, rgba(255,255,255,0) 70%);
+}
+
+.minion-content-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1000px;
+    width: 100%;
+}
+
+.minion-visual {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* Placeholder minion */
+.img-placeholder-minion {
+    width: 300px; height: 300px;
+    background-color: transparent;
+}
+.minion-visual img {
+    max-width: 100%;
+    height: auto;
+    transform: rotate(-5deg); /* Légère inclinaison fun */
+}
+
+.minion-text-group {
+    flex: 1;
+    text-align: left;
+}
+
+.minion-text-group h2 {
+    font-family: var(--font-titles);
+    font-weight: 900;
+    font-size: 2.2rem;
+    line-height: 1.2;
+    color: white;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.btn-discover-blue {
+    background-color: var(--blue-header);
+    color: white;
+    border: none; padding: 12px 30px;
+    border-radius: 30px; font-weight: 800;
+    cursor: pointer; box-shadow: 0 4px 0 #4A89C8;
+    margin-top: 10px;
+}
+
+
+/* --- SECTION TURN AND LEARN --- */
+.turn-learn-section {
+    text-align: center;
+    padding: 60px 20px 100px 20px;
+}
+
+.turn-title {
+    font-family: var(--font-titles);
+    font-weight: 800;
+    font-size: 2.8rem;
+    color: var(--blue-title);
+    text-transform: uppercase;
+    margin-bottom: 30px;
+}
+
+.btn-pink-large {
+    background-color: var(--pink-btn);
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-family: var(--font-titles);
+    font-weight: 800;
+    font-size: 1.1rem;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(255, 126, 147, 0.4);
+    transition: transform 0.2s;
+}
+.btn-pink-large:hover { transform: scale(1.05); }
+
+
+/* --- FOOTER (Identique) --- */
+footer {
+    text-align: center; padding: 40px 20px;
+    color: #8CBFE3; font-size: 0.9rem;
+    background-color: var(--bg-color); /* Assure la continuité */
+}
+
+.footer-content {
+    display: flex; justify-content: space-between; align-items: center;
+    max-width: 1000px; margin: 0 auto 30px auto;
+    border-bottom: 1px solid #daeaf5; padding-bottom: 20px;
+}
+
+/* Logo du bas (Footer) */
+.footer-logo {
+    height: 250px; /* Souvent un peu plus petit en bas */
+    width: auto;
+    display: block;
+}
+.footer-links a { margin: 0 15px; color: var(--blue-header); font-weight: 600; }
+.footer-social span { margin-left: 15px; font-weight: bold; cursor: pointer; }
+.copyright { font-size: 0.7rem; opacity: 0.7; }
+

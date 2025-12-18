@@ -1,0 +1,155 @@
+/* ==========================================================================
+   1. VARIABLES & RESET (FUSIONNÉS)
+   ========================================================================== */
+:root {
+    --bg-color: #F0FAFF;
+    --blue-header: #6CA6D8;
+    --blue-title: #6CA6D8;
+    --blue-text-light: #8CBFE3;
+    --pink-flip: #FF6B81;
+    --pink-btn: #FF6B81;
+    --pink-price: #FF6B81;
+    --green-border: #98FB98;
+    --btn-blue: #A3C9F0;
+    --yellow-minion: #FCEFA3;
+    --yellow-glow: rgba(252, 239, 163, 0.8);
+    --font-titles: 'Quicksand', sans-serif;
+    --font-body: 'Montserrat', sans-serif;
+    /* Apro & Contact */
+    --color-blue-main: #689bc4;
+    --color-text-label: #7ca5c2;
+    --color-input-bg: #f5faff;
+    --color-input-border: #9ec5e4;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--bg-color);
+    overflow-x: hidden;
+}
+
+/* ==========================================================================
+   2. NAVIGATION & HEADER (IDENTIQUES À TES CSS)
+   ========================================================================== */
+header, .navbar-container { padding: 20px 40px; display: flex; justify-content: center; }
+
+.navbar {
+    background-color: var(--blue-header);
+    width: 100%; max-width: 1200px; height: 70px;
+    border-radius: 35px;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 0 30px; color: white;
+    box-shadow: 0 4px 10px rgba(108, 166, 216, 0.3);
+}
+
+.nav-left a, .nav-right a {
+    color: white; margin: 0 15px; font-size: 0.85rem;
+    text-transform: uppercase; letter-spacing: 0.5px;
+}
+
+.header-logo {
+    height: 250px; /* Taille conservée selon ta demande */
+    width: auto;
+    display: block;
+}
+
+.btn-login {
+    background-color: rgba(255, 255, 255, 0.25);
+    border: none; padding: 10px 20px; border-radius: 20px;
+    color: white; font-weight: bold; cursor: pointer;
+    text-transform: uppercase; font-size: 0.8rem;
+}
+
+/* ==========================================================================
+   3. ACCUEIL (FLIP.CSS)
+   ========================================================================== */
+.hero-title { font-family: var(--font-titles); font-weight: 900; font-size: 3.5rem; color: var(--pink-flip); text-transform: uppercase; margin-bottom: 30px; }
+.img-placeholder-circle {
+    width: 600px; height: 350px; background-color: #ffffff;
+    border-radius: 50% / 20%; box-shadow: 0 0 40px 20px rgba(255, 255, 255, 0.8) inset;
+    display: flex; align-items: center; justify-content: center;
+}
+.hero-subtitle { font-family: 'Impact', sans-serif; font-size: 2rem; color: var(--pink-flip); opacity: 0.7; }
+.home-minion-section { background: radial-gradient(circle, var(--yellow-glow) 0%, rgba(255,255,255,0) 70%); }
+.btn-discover-blue { background-color: var(--blue-header); color: white; border: none; padding: 12px 30px; border-radius: 30px; font-weight: 800; box-shadow: 0 4px 0 #4A89C8; }
+.btn-pink-large { background-color: var(--pink-btn); color: white; border: none; padding: 15px 40px; border-radius: 50px; font-weight: 800; font-size: 1.1rem; }
+
+/* ==========================================================================
+   4. PRODUITS (PRODS.CSS)
+   ========================================================================== */
+.page-title { font-family: var(--font-titles); font-size: 2.2rem; font-weight: 800; margin-bottom: 50px; color: var(--blue-title); }
+.product-card { background: white; width: 320px; border-radius: 35px; border: 3px solid var(--green-border); padding: 25px; display: flex; flex-direction: column; align-items: center; }
+.image-box { width: 100%; height: 200px; background-color: #F9F9F9; border-radius: 20px; overflow: hidden; }
+.image-box img { width: 100%; height: 100%; object-fit: contain; }
+.price { font-family: var(--font-titles); color: var(--pink-price); font-size: 1.8rem; font-weight: 900; }
+.banner-skewed { background-color: var(--yellow-minion); transform: rotate(-3deg) scale(1.05); padding: 50px 0; }
+.minion-img { height: 150px; width: auto; object-fit: contain; }
+
+/* ==========================================================================
+   5. À PROPOS (APRO.CSS)
+   ========================================================================== */
+/* On utilise .content-wrapper pour isoler les styles de cette page */
+.content-wrapper .main-title { color: var(--color-blue-main); font-size: 3.5rem; font-weight: 800; }
+.text-block h2 { color: var(--color-blue-main); font-size: 1.4rem; font-weight: 800; margin-bottom: 25px; }
+.images { display: flex; justify-content: center; gap: 20px; height: 300px; }
+.feature-list li::before { content: "•"; color: var(--pink-flip); font-weight: bold; font-size: 1.5rem; position: absolute; left: 0; top: -5px; }
+
+/* ==========================================================================
+   6. CONTACT (CONATCT.CSS)
+   ========================================================================== */
+.contact-page .main-title { font-size: 3rem; color: var(--color-blue-main); }
+.form-group input, .form-group textarea {
+    width: 100%; padding: 15px; border: 2px solid var(--color-input-border);
+    background-color: var(--color-input-bg); font-family: var(--font-body);
+}
+.btn-submit { background-color: var(--color-blue-main); color: white; padding: 15px 40px; border: none; font-weight: 600; }
+.or-divider { font-size: 4rem; font-weight: 900; color: #cddff2; }
+
+/* ==========================================================================
+   7. MINIONS (MINIONS.CSS)
+   ========================================================================== */
+/* Appliqué uniquement si le body a le fond jaune */
+body[style*="background-color: var(--color-bg-yellow)"], .minions-page { background-color: #ffec00 !important; }
+.deco-minion { position: absolute; z-index: 5; }
+.minion-top-left { top: 50px; left: 0; width: 250px; }
+.minion-hanging-right { top: 200px; right: 0; width: 200px; }
+.white-box { background-color: #ffffff; border-radius: 40px; padding: 40px; display: flex; align-items: center; position: relative; }
+.minion-mega { position: absolute; left: -50px; bottom: -20px; width: 200px; }
+
+/* ==========================================================================
+   8. FOOTER (IDENTIQUE)
+   ========================================================================== */
+footer { text-align: center; padding: 40px 20px; color: #8CBFE3; }
+.footer-logo { height: 250px; width: auto; display: block; margin: 0 auto; }
+.footer-links a { margin: 0 15px; color: var(--blue-header); }
+
+/* ==========================================================================
+   9. LE RESPONSIVE (ASSEMBLAGE COMPLET)
+   ========================================================================== */
+@media (max-width: 900px) {
+    /* Navbar Responsive */
+    .navbar { flex-direction: column; height: auto; padding: 20px; gap: 15px; }
+    .nav-left, .nav-right { display: flex; flex-direction: column; gap: 10px; text-align: center; }
+    .header-logo { height: 120px; } /* On réduit un peu le logo pour qu'il tienne sur mobile */
+    
+    /* Contenu Responsive */
+    .hero-title { font-size: 2.5rem; }
+    .main-title { font-size: 2.5rem !important; }
+    .images { flex-direction: column; height: auto; }
+    .images img { width: 100%; height: auto; }
+    
+    /* Grille produits */
+    .products-container { flex-direction: column; align-items: center; }
+    .product-card { width: 90%; }
+    
+    /* Minions Responsive */
+    .minion-top-left, .minion-hanging-right { display: none; }
+    .white-box { flex-direction: column; padding-top: 80px; text-align: center; }
+    .minion-mega { left: 50%; transform: translateX(-50%); top: -60px; bottom: auto; width: 120px; }
+    
+    /* Footer Responsive */
+    .footer-content { flex-direction: column; gap: 20px; }
+    .footer-logo { height: 120px; }
+}
